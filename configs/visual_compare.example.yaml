@@ -1,0 +1,9 @@
+# Example for experiment 4 (visual comparison). Copy to visual_compare.yaml and edit paths.
+methods_config: configs/methods.yaml
+ffcc_checkpoint: results/checkpoints/ffcc.pt
+# Optional: CSV manifest (same format as evaluate) to show angular error + GT WB
+manifest: ""
+out_dir: results/figures/visual_compare
+images:
+  - path/to/image1.png
+  # - path/to/image2.jpg

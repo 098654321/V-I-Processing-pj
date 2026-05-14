@@ -1,0 +1,25 @@
+n_bins: 64
+bin_size: 0.03125   # 1/32
+u_lo: -1.0
+v_lo: -1.0
+eps: 1.0e-6
+assume_srgb: true
+dark_thresh: 0.02
+sat_thresh: 0.98
+use_luminance_weight: true
+sqrt_hist: true
+use_fft: true
+fft_use_conj: false   # if peaks shift wrongly, try true
+dealias_mode: "gray_world"  # gray_world | none
+preview_size: [64, 48]      # height, width or null to disable
+temperature: 1.0
+
+training:
+  loss: "gaussian_ce"       # gaussian_ce | angular
+  target_sigma_bins: 1.5
+  lambda_l2: 1.0e-4
+  lr: 0.01
+  epochs: 200
+  batch_size: 16
+  device: "cpu"
+  auto_uv_lo: false        # if true, scan manifest first to set u_lo,v_lo

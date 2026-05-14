@@ -1,0 +1,7 @@
+# User: set root to dataset folder; use manifest CSV for listing samples.
+root: ""
+manifest_train: ""
+manifest_val: ""
+manifest_test: ""
+# Optional: crop color checker / mask — supply path pattern per image if needed
+mask_dir: ""

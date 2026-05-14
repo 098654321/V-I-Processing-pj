@@ -1,0 +1,24 @@
+assume_srgb: true
+dark_thresh: 0.02
+sat_thresh: 0.98
+
+gray_world:
+  use_mask: true
+  mask_high_saturation: false
+  sat_ratio_thresh: 0.95  # if mask_high_saturation: drop pixels with max(rgb)/sum(rgb) > thresh (simple proxy)
+
+white_patch:
+  luminance: "max_rgb"   # or "luma_bt709"
+  top_percent: 1.0       # default variant; evaluate.py can sweep
+  aggregation: "mean"    # mean | median
+
+grey_edge:
+  order: 1
+  minkowski_p: 6
+  sigma: 1.0
+  erode_border_px: 5
+  mask_dark: true
+  mask_saturated: true
+
+# Downsample long edge for stats only (0 = disabled)
+max_long_edge: 0
