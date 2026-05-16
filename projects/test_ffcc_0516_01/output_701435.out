@@ -1,0 +1,48 @@
+Sender: LSF System <lsfadmin@c001>
+Subject: Job 701435: <test_ffcc> in cluster <hpc> Exited
+
+Job <test_ffcc> was submitted from host <mn01> by user <jhtang2024> in cluster <hpc> at Sat May 16 11:43:58 2026
+Job was executed on host(s) <c001>, in queue <normal>, as user <jhtang2024> in cluster <hpc> at Sat May 16 11:43:58 2026
+</share/home/jhtang2024> was used as the home directory.
+</share/home/jhtang2024/Desktop/pj/V-I-Processing-pj> was used as the working directory.
+Started at Sat May 16 11:43:58 2026
+Terminated at Sat May 16 11:45:12 2026
+Results reported at Sat May 16 11:45:12 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+python -m awb_lab.evaluate --manifest data/metadata/simplecube_test.csv --ffcc-checkpoint results/checkpoints/ffcc.pt --out results/tables/metrics.csv --group-by-scene
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   125.45 sec.
+    Max Memory :                                 312 MB
+    Average Memory :                             294.23 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                145
+    Run time :                                   73 sec.
+    Turnaround time :                            74 sec.
+
+The output (if any) follows:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/evaluate.py", line 267, in <module>
+    main()
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/evaluate.py", line 235, in main
+    w.writerows(sum_rows)
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/csv.py", line 157, in writerows
+    return self.writer.writerows(map(self._dict_to_list, rowdicts))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/csv.py", line 149, in _dict_to_list
+    raise ValueError("dict contains fields not in fieldnames: "
+ValueError: dict contains fields not in fieldnames: 'ffcc_num_params', 'ffcc_n_bins', 'ffcc_preview_hw'

@@ -109,7 +109,7 @@ def estimate_illuminant_grey_edge(
         if use_inf:
             val = float(np.max(rv))
         else:
-            val = float((np.mean(np.power(rv.astype(np.float64), p))) ** (1.0 / p)))
+            val = float((np.mean(np.power(rv.astype(np.float64), p))) ** (1.0 / p))
         values.append(val)
 
     L = np.maximum(np.asarray(values, dtype=np.float64), eps)
