@@ -1,1 +1,8 @@
+# Python cache
 data/raw/
+__pycache__
+
+# IDE
+.vscode/
+.idea/
+.cursor/
