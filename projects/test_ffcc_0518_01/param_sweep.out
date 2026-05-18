@@ -1,0 +1,36 @@
+Sender: LSF System <lsfadmin@c001>
+Subject: Job 702361: <param_sweep> in cluster <hpc> Done
+
+Job <param_sweep> was submitted from host <mn01> by user <jhtang2024> in cluster <hpc> at Mon May 18 19:30:57 2026
+Job was executed on host(s) <c001>, in queue <normal>, as user <jhtang2024> in cluster <hpc> at Mon May 18 19:30:57 2026
+</share/home/jhtang2024> was used as the home directory.
+</share/home/jhtang2024/Desktop/pj/V-I-Processing-pj> was used as the working directory.
+Started at Mon May 18 19:30:57 2026
+Terminated at Mon May 18 19:38:35 2026
+Results reported at Mon May 18 19:38:35 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+python -m awb_lab.run_experiments --manifest data/metadata/simplecube_test.csv --methods-config configs/methods.yaml --out results/tables/param_sweep.csv
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   481.56 sec.
+    Max Memory :                                 75 MB
+    Average Memory :                             64.04 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                130
+    Run time :                                   464 sec.
+    Turnaround time :                            458 sec.
+
+The output (if any) follows:
+
+wrote /share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/results/tables/param_sweep.csv

@@ -1,0 +1,261 @@
+Sender: LSF System <lsfadmin@c001>
+Subject: Job 702364: <abliation> in cluster <hpc> Exited
+
+Job <abliation> was submitted from host <mn01> by user <jhtang2024> in cluster <hpc> at Mon May 18 19:42:50 2026
+Job was executed on host(s) <c001>, in queue <normal>, as user <jhtang2024> in cluster <hpc> at Mon May 18 19:42:50 2026
+</share/home/jhtang2024> was used as the home directory.
+</share/home/jhtang2024/Desktop/pj/V-I-Processing-pj> was used as the working directory.
+Started at Mon May 18 19:42:50 2026
+Terminated at Mon May 18 19:43:02 2026
+Results reported at Mon May 18 19:43:02 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+python -m awb_lab.run_experiments --mode ffcc_bins --manifest-train data/metadata/simplecube_train.csv --ffcc-config configs/ffcc.yaml --out-dir results/ffcc_bins_sweep --val-ratio 0.1 --seed 0
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   8.00 sec.
+    Max Memory :                                 243 MB
+    Average Memory :                             207.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                67
+    Run time :                                   11 sec.
+    Turnaround time :                            12 sec.
+
+The output (if any) follows:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 421, in <module>
+    main()
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 295, in main
+    run_ffcc_bins_sweep(root, args)
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 186, in run_ffcc_bins_sweep
+    model = run_ffcc_training(
+            ^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/train_ffcc.py", line 226, in run_ffcc_training
+    model = FFCCModel(cfg).to(device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1340, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 927, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1326, in convert
+    return t.to(
+           ^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/cuda/__init__.py", line 319, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+Sender: LSF System <lsfadmin@c001>
+Subject: Job 702370: <abliation> in cluster <hpc> Exited
+
+Job <abliation> was submitted from host <gpu02> by user <jhtang2024> in cluster <hpc> at Mon May 18 20:06:50 2026
+Job was executed on host(s) <c001>, in queue <normal>, as user <jhtang2024> in cluster <hpc> at Mon May 18 20:06:51 2026
+</share/home/jhtang2024> was used as the home directory.
+</share/home/jhtang2024/Desktop/pj/V-I-Processing-pj> was used as the working directory.
+Started at Mon May 18 20:06:51 2026
+Terminated at Mon May 18 20:06:52 2026
+Results reported at Mon May 18 20:06:52 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+python -m awb_lab.run_experiments ffcc_bins data/metadata/simplecube_train.csv configs/ffcc.yaml results/ffcc_bins_sweep 0.1 0
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   0.06 sec.
+    Max Memory :                                 -
+    Average Memory :                             -
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              -
+    Max Threads :                                -
+    Run time :                                   0 sec.
+    Turnaround time :                            2 sec.
+
+The output (if any) follows:
+
+/share/apps/anaconda3/bin/python: Error while finding module specification for 'awb_lab.run_experiments' (ModuleNotFoundError: No module named 'awb_lab')
+Sender: LSF System <lsfadmin@c001>
+Subject: Job 702371: <abliation> in cluster <hpc> Exited
+
+Job <abliation> was submitted from host <gpu02> by user <jhtang2024> in cluster <hpc> at Mon May 18 20:08:21 2026
+Job was executed on host(s) <c001>, in queue <normal>, as user <jhtang2024> in cluster <hpc> at Mon May 18 20:08:21 2026
+</share/home/jhtang2024> was used as the home directory.
+</share/home/jhtang2024/Desktop/pj/V-I-Processing-pj> was used as the working directory.
+Started at Mon May 18 20:08:21 2026
+Terminated at Mon May 18 20:08:22 2026
+Results reported at Mon May 18 20:08:22 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+python -m awb_lab.run_experiments ffcc_bins data/metadata/simplecube_train.csv configs/ffcc.yaml results/ffcc_bins_sweep 0.1 0
+------------------------------------------------------------
+
+Exited with exit code 2.
+
+Resource usage summary:
+
+    CPU time :                                   5.26 sec.
+    Max Memory :                                 -
+    Average Memory :                             -
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              -
+    Max Threads :                                -
+    Run time :                                   0 sec.
+    Turnaround time :                            1 sec.
+
+The output (if any) follows:
+
+usage: run_experiments.py [-h] [--mode {sweep,visual,ffcc_bins}]
+                          [--manifest MANIFEST]
+                          [--methods-config METHODS_CONFIG] [--out OUT]
+                          [--visual-yaml VISUAL_YAML]
+                          [--ffcc-checkpoint FFCC_CHECKPOINT]
+                          [--manifest-train MANIFEST_TRAIN]
+                          [--manifest-val MANIFEST_VAL]
+                          [--ffcc-config FFCC_CONFIG] [--out-dir OUT_DIR]
+                          [--val-ratio VAL_RATIO] [--seed SEED]
+run_experiments.py: error: unrecognized arguments: ffcc_bins data/metadata/simplecube_train.csv configs/ffcc.yaml results/ffcc_bins_sweep 0.1 0
+Sender: LSF System <lsfadmin@c001>
+Subject: Job 702372: <abliation> in cluster <hpc> Exited
+
+Job <abliation> was submitted from host <gpu02> by user <jhtang2024> in cluster <hpc> at Mon May 18 20:09:22 2026
+Job was executed on host(s) <c001>, in queue <normal>, as user <jhtang2024> in cluster <hpc> at Mon May 18 20:09:23 2026
+</share/home/jhtang2024> was used as the home directory.
+</share/home/jhtang2024/Desktop/pj/V-I-Processing-pj> was used as the working directory.
+Started at Mon May 18 20:09:23 2026
+Terminated at Mon May 18 20:09:27 2026
+Results reported at Mon May 18 20:09:27 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+python -m awb_lab.run_experiments --mode ffcc_bins --manifest-train data/metadata/simplecube_train.csv --ffcc-config configs/ffcc.yaml --out-dir results/ffcc_bins_sweep --val-ratio 0.1 --seed 0
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   7.12 sec.
+    Max Memory :                                 39 MB
+    Average Memory :                             39.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                67
+    Run time :                                   4 sec.
+    Turnaround time :                            5 sec.
+
+The output (if any) follows:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 421, in <module>
+    main()
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 295, in main
+    run_ffcc_bins_sweep(root, args)
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 186, in run_ffcc_bins_sweep
+    model = run_ffcc_training(
+            ^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/train_ffcc.py", line 226, in run_ffcc_training
+    model = FFCCModel(cfg).to(device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1340, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 927, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1326, in convert
+    return t.to(
+           ^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/cuda/__init__.py", line 319, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+Sender: LSF System <lsfadmin@gpu02>
+Subject: Job 702373: <abliation> in cluster <hpc> Exited
+
+Job <abliation> was submitted from host <gpu02> by user <jhtang2024> in cluster <hpc> at Mon May 18 20:10:48 2026
+Job was executed on host(s) <gpu02>, in queue <normal>, as user <jhtang2024> in cluster <hpc> at Mon May 18 20:10:49 2026
+</share/home/jhtang2024> was used as the home directory.
+</share/home/jhtang2024/Desktop/pj/V-I-Processing-pj> was used as the working directory.
+Started at Mon May 18 20:10:49 2026
+Terminated at Mon May 18 20:11:12 2026
+Results reported at Mon May 18 20:11:12 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+python -m awb_lab.run_experiments --mode ffcc_bins --manifest-train data/metadata/simplecube_train.csv --ffcc-config configs/ffcc.yaml --out-dir results/ffcc_bins_sweep --val-ratio 0.1 --seed 0
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   8.63 sec.
+    Max Memory :                                 244 MB
+    Average Memory :                             162.20 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                67
+    Run time :                                   23 sec.
+    Turnaround time :                            24 sec.
+
+The output (if any) follows:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 421, in <module>
+    main()
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 295, in main
+    run_ffcc_bins_sweep(root, args)
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/run_experiments.py", line 186, in run_ffcc_bins_sweep
+    model = run_ffcc_training(
+            ^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/Desktop/pj/V-I-Processing-pj/src/awb_lab/train_ffcc.py", line 226, in run_ffcc_training
+    model = FFCCModel(cfg).to(device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1340, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 927, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1326, in convert
+    return t.to(
+           ^^^^^
+  File "/share/home/jhtang2024/.conda/envs/classes_pj_env/lib/python3.11/site-packages/torch/cuda/__init__.py", line 319, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: No CUDA GPUs are available
