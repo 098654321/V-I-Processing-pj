@@ -77,6 +77,17 @@ def build_methods(
     return out
 
 
+def _union_fieldnames(rowdicts: List[Dict[str, object]]) -> List[str]:
+    keys: List[str] = []
+    seen: set[str] = set()
+    for row in rowdicts:
+        for k in row:
+            if k not in seen:
+                seen.add(k)
+                keys.append(k)
+    return keys
+
+
 def _ffcc_meta_from_ckpt(path: str) -> Dict[str, object]:
     try:
         m = FFCCModel.load(path)
@@ -202,7 +213,7 @@ def main() -> None:
     if not out_path.is_absolute():
         out_path = (root / out_path).resolve()
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    fieldnames = list(rows[0].keys()) if rows else []
+    fieldnames = _union_fieldnames(rows)
     with out_path.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fieldnames)
         if rows:
@@ -229,7 +240,7 @@ def main() -> None:
             rec.update({k: v for k, v in ffcc_meta.items() if k.startswith("ffcc_")})
         sum_rows.append(rec)
     with summary_path.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(sum_rows[0].keys()) if sum_rows else [])
+        w = csv.DictWriter(f, fieldnames=_union_fieldnames(sum_rows))
         if sum_rows:
             w.writeheader()
             w.writerows(sum_rows)
@@ -254,7 +265,7 @@ def main() -> None:
                 )
         if srows:
             with scene_path.open("w", newline="", encoding="utf-8") as f:
-                w = csv.DictWriter(f, fieldnames=list(srows[0].keys()))
+                w = csv.DictWriter(f, fieldnames=_union_fieldnames(srows))
                 w.writeheader()
                 w.writerows(srows)
             print("wrote", scene_path)
